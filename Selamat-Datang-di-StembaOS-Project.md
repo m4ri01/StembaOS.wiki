@@ -1,2 +1,0 @@
-# Selamat datang di StembaOS Project
-StembaOS adalah salah satu distro GNU/Linux turunan Ubuntu yang di kembangkan oleh kelompok siswa SMK TKJ SMKN 7 Semarang. Versi pertama StembaOS adalah StembaOS Joglo, dikembangkan oleh angkatan TKJ 2013 yang diketuai oleh Melki Mario Gulo.
